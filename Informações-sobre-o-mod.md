@@ -34,7 +34,7 @@ Como vimos anteriormente e como voce aprendeu.O arquivo "info.json" é usado par
   "name": "NomeDoMod",
   "title": "Título do Mod",
   "author": "Nome do Autor",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "factorio_version": "1.1",
   "dependencies": [
     "base >= 1.1.70",
