@@ -31,15 +31,19 @@ Como vimos anteriormente e como voce aprendeu.O arquivo "info.json" é usado par
 ```
 
 {
-    "name": "meu-mod-legal",
-    "version": "0.0.1",
-    "title": "Meu Mod Legal",
-    "author": "Seu Nome",
-    "contact": "Seu email ou numero",
-    "homepage": "Seu site",
-    "description": "Minha descrinção do mod e, ele e muito legal!!",
-    "factorio_version": "1.1",
-    "dependencies": ["base >= 1.1.70"]
+  "name": "NomeDoMod",
+  "title": "Título do Mod",
+  "author": "Nome do Autor",
+  "version": "1.0.0",
+  "factorio_version": "1.1",
+  "dependencies": [
+    "base >= 1.1.70",
+   ],
+  "description": "Descrição do Mod",
+  "homepage": "https://www.exemplo.com/mod",
+  "contact": "email_do_autor@exemplo.com",
+  "license": "Licença do Mod (por exemplo: MIT, GPLv3, etc.)",
+  "thumbnail": "thumbnail.png"
 }
 
 ```
