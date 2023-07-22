@@ -51,3 +51,9 @@ Como vimos anteriormente e como voce aprendeu.O arquivo "info.json" é usado par
 Esse arquivo ajuda o jogo a entender as informações relevantes sobre o mod, permitindo sua exibição na lista de mods disponíveis e garantindo que os mods estejam de acordo com as versões corretas do jogo e quaisquer dependências necessárias.
 
 Lembre-se de que as informações podem variar ligeiramente com o tempo e as atualizações do jogo, mas essa é uma explicação geral do arquivo "info.json" e sua importância no contexto do jogo Factorio e sua comunidade de modding.
+
+***
+
+**Proxima página:**
+
+[Graficos, estilos e imagens do mod](https://github.com/LUISDASARTIMANHAS/factorio-dev-wiki/wiki/Gr%C3%A1ficos,-estilos-e-imagens-do-mod)
