@@ -7,4 +7,8 @@ Aqui voce vai poder aprender a como criar seu mod do 0!
 
 [Estrutura Dos Arquivos](https://github.com/LUISDASARTIMANHAS/factorio-dev-wiki/wiki/Estrutura-dos-arquivos)
 
+## Informações do mod
+
+[Informações sobre o mod](https://github.com/LUISDASARTIMANHAS/factorio-dev-wiki/wiki/Informa%C3%A7%C3%B5es-sobre-o-mod)
+
 ***
