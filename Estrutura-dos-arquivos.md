@@ -14,3 +14,16 @@ Crie uma pasta com o nome do seu mod, ela não deve incluir espaços, deve inclu
 
 ***
 
+Agora com o arquivo base criado, crie mais algumas pastas dentro.
+
+Crie a pasta
+
+`Locale,
+control,
+data,
+graficos`
+
+como na foto a seguir.
+
+![image](https://github.com/LUISDASARTIMANHAS/factorio-dev-wiki/assets/75493473/aa2a906e-f29e-4624-9d25-d69a24c3b09f)
+
