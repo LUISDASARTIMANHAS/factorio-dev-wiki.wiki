@@ -10,7 +10,7 @@ Crie uma pasta com o nome do seu mod, ela não deve incluir espaços, deve inclu
 
 ## Jeito correto: 
 
-`meu_mod_0.0.1`
+`meu-mod_0.0.1`
 
 ***
 
