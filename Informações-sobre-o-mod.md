@@ -31,7 +31,7 @@ Como vimos anteriormente e como voce aprendeu.O arquivo "info.json" é usado par
 ```
 
 {
-  "name": "NomeDoMod",
+  "name": "meu-mod_0.0.1",
   "title": "Título do Mod",
   "author": "Nome do Autor",
   "version": "0.0.1",
