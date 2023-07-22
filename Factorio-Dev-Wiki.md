@@ -1,5 +1,4 @@
-# Welcome to the factorio-dev-wiki wiki!
-
+# Seja bem vindo a wiki!
 Aqui voce vai poder aprender a como criar seu mod do 0!
 
 ***
