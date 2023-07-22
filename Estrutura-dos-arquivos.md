@@ -27,3 +27,14 @@ como na foto a seguir.
 
 ![image](https://github.com/LUISDASARTIMANHAS/factorio-dev-wiki/assets/75493473/aa2a906e-f29e-4624-9d25-d69a24c3b09f)
 
+***
+
+Com as pastas criadas dentro da sua pasta do mod, concluímos as pastas bases para que o mod funcione.
+
+crie alguns arquivos na pasta do seu mod.
+
+crie os arquivos.
+
+`
+
+`
