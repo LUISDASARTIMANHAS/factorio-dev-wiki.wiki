@@ -54,4 +54,6 @@ como mostrado na imagem a seguir.
 
 ***
 
-Proxima página:
+**Proxima página:**
+
+[Informações sobre o mod](https://github.com/LUISDASARTIMANHAS/factorio-dev-wiki/wiki/Informa%C3%A7%C3%B5es-sobre-o-mod)
