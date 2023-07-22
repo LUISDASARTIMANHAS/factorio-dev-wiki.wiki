@@ -40,9 +40,9 @@ data.lua,
 info.json,
 `
 
-o data.lua e responsável por carregar todas os arquivos do seu mod. 
+o **data.lua** e responsável por carregar todas os arquivos do seu mod. 
 
-o info.json contem todas as informações do seu mod e tudo sobre ele.
+o **info.json** contem todas as informações do seu mod e tudo sobre ele.
 
 Coloque uma imagem que represente seu mod, ela sera o icone do seu mod.
 
@@ -52,3 +52,6 @@ como mostrado na imagem a seguir.
 
 ![image](https://github.com/LUISDASARTIMANHAS/factorio-dev-wiki/assets/75493473/26701683-80f5-4090-a93d-38ac71ad4248)
 
+***
+
+Proxima página:
