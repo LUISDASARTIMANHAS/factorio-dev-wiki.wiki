@@ -48,7 +48,7 @@ Como vimos anteriormente e como voce aprendeu.O arquivo "info.json" é usado par
 
 ```
 
-[Criador automático de info.json](https://pingobras-factorio-mod-creator.glitch.me/criar-info-json.htm)
+[Criador automático de info.json](https://pingobras-factorio-mod-creator.glitch.me/criar-info-json.html)
 
 Esse arquivo ajuda o jogo a entender as informações relevantes sobre o mod, permitindo sua exibição na lista de mods disponíveis e garantindo que os mods estejam de acordo com as versões corretas do jogo e quaisquer dependências necessárias.
 
