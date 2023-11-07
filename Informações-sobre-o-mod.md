@@ -10,8 +10,6 @@ Como vimos anteriormente e como voce aprendeu.O arquivo "info.json" é usado par
 
 "factorio_version": A versão do Factorio para a qual o mod é compatível.
 
-"dependencies": Lista de outros mods nos quais esse mod depende para funcionar corretamente.
-
 "description": Uma descrição detalhada do mod, explicando o que ele faz e quais mudanças ou adições ele traz ao jogo.
 
 "homepage": Um link para a página do mod, caso haja mais informações disponíveis na web.
